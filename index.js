@@ -72,7 +72,7 @@ app.get("/api/sync-db", async (req, res) => {
 });
 
 //app.get('/proxyimg', controllers.Image.proxyImage);
-app.get("/imgproxy", validateImageUrl, validateImageFormat(), controllers.Image.imgProxy);// validateImageUrl, validateImageFormat(), controllers.Image.imgProxy);
+app.get("/api/imgproxy", validateImageUrl, validateImageFormat(), controllers.Image.imgProxy);// validateImageUrl, validateImageFormat(), controllers.Image.imgProxy);
 
 app.get('/api/test', controllers.Article.test);
 app.get('/api/articles', controllers.Article.getArticles);
