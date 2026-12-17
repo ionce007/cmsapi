@@ -19,9 +19,21 @@ env.config();
 
 const app = express();
 
+// ✅ 全局开启CORS，放在所有路由前面
+app.use(
+  cors({
+    // 生产建议写你的前端域名，不要用 *
+    origin: "https://cms.foryet.com",
+    origin: "*",
+    methods: ["GET", "POST", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
+    credentials: true,
+  }),
+);
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-
+/*
 app.use((req, res, next) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET,OPTIONS,POST");
@@ -33,18 +45,7 @@ app.use((req, res, next) => {
   }
   next();
 });
-
-// ✅ 全局开启CORS，放在所有路由前面
-app.use(
-  cors({
-    // 生产建议写你的前端域名，不要用 *
-    // origin: "https://xxx.vercel.app",
-    origin: "*",
-    methods: ["GET", "POST", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization"],
-    credentials: true,
-  }),
-);
+*/
 
 //import app from "../index.js"; // 导入 index.js 中的 Express 应用
 //defineAssociations();
