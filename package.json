@@ -18,7 +18,7 @@
         "dotenv": "^17.4.2",
         "express": "^5.2.1",
         "jsonwebtoken": "^9.0.3",
-        "marked": "^18.4.2",
+        "marked": "^4.3.0",
         "mysql2": "^3.23.2",
         "nodemailer": "^10.0.15",
         "pg-hstore": "^2.3.4",
