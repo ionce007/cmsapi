@@ -23,7 +23,7 @@ const app = express();
 app.use(
   cors({
     // 生产建议写你的前端域名，不要用 *
-    origin: "https://cms.foryet.com",
+    origin: "*",
     origin: "*",
     methods: ["GET", "POST", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
