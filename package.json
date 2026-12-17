@@ -1,0 +1,31 @@
+{
+    "name": "cms-api",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "local": "node index.js",
+        "dev": "vercel dev",
+        "build": "vercel build",
+        "start": "vercel start"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^1.20.0",
+        "bcryptjs": "^3.0.3",
+        "dotenv": "^17.4.2",
+        "express": "^5.2.1",
+        "jsonwebtoken": "^9.0.3",
+        "marked": "^18.4.2",
+        "mysql2": "^3.23.2",
+        "nodemailer": "^10.0.15",
+        "pg-hstore": "^2.3.4",
+        "qiniu": "^7.15.2",
+        "qiniu-js": "^3.4.4",
+        "sanitize-html": "^2.18.0",
+        "sequelize": "^6.37.8",
+        "sync-request": "^6.1.0"
+    }
+}
