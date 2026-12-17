@@ -24,7 +24,7 @@
         "pg-hstore": "^2.3.4",
         "qiniu": "^7.15.2",
         "qiniu-js": "^3.4.4",
-        "sanitize-html": "^2.18.0",
+        "sanitize-html": "^2.11.0",
         "sequelize": "^6.37.8",
         "sync-request": "^6.1.0"
     }
