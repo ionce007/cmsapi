@@ -23,6 +23,7 @@ const cfg = {
         password: process.env.DB_PASS,
         database: process.env.DB_NAME,
         dialect: 'mysql',
+        dialectModule: require('mysql2'), // 可以强制手动注入，绕开sequelize自动查找逻辑
         pool: { max: 5, min: 0, acquire: 30000, idle: 3000 }
     }
 };
